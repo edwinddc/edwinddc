@@ -21,8 +21,8 @@ I’m currently focused on hands-on labs, cybersecurity projects at Zaio Institu
 <hr>
 
 ### `$ git log --oneline -1`
-
-- `WIP` Improving skills on ***SOC Analysis and Triage***
+`[+] Improving skills on:`
+- `WIP` ***SOC Analysis and Triage***
 - `WIP` ***Nmap***
 - `WIP` ***Metasploit***
 - `WIP` ***SIEM***
@@ -36,7 +36,7 @@ I’m currently focused on hands-on labs, cybersecurity projects at Zaio Institu
 
 ### `$ ls ~/skills.txt`
 
-![HTML](https://img.shields.io/badge/HTML-161B22?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-161B22?style=flat-square&logo=css3&logoColor=white) ![Javascript](https://img.shields.io/badge/Javascript-161B22?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=white) ![ProsgreSql](https://img.shields.io/badge/ProsgreSql-161B22?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=white) ![Networking](https://img.shields.io/badge/Networking-161B22?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-161B22?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-161B22?style=flat-square&logo=css3&logoColor=white) ![Javascript](https://img.shields.io/badge/Javascript-161B22?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=white) ![ProsgreSql](https://img.shields.io/badge/ProsgreSql-161B22?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=white) ![Networking](https://img.shields.io/badge/Networking-161B22?style=flat-square)![Metasploit](https://img.shields.io/badge/Metasploit-161B22?style=flat-square) ![Nmap](https://img.shields.io/badge/Nmap-161B22?style=flat-square)
 
 <hr>
 
